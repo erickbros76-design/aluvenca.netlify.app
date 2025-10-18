@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdfaf6;
+  color: #333;
+}
+
+header {
+  background-color: #004080;
+  color: white;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1em;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  background-color: #e6d3b3;
+  text-align: center;
+  padding: 2em;
+}
+
+.hero img {
+  max-width: 100%;
+  height: auto;
+  margin-top: 1em;
+}
+
+section {
+  padding: 2em;
+}
+
+.servicios {
+  list-style: none;
+  padding: 0;
+}
+
+.servicios li {
+  background-color: #d9e6f2;
+  margin: 0.5em 0;
+  padding: 1em;
+  border-radius: 5px;
+}
+
+.galeria {
+  display: flex;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+
+.galeria img {
+  width: 30%;
+  border-radius: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+input, textarea {
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #004080;
+  color: white;
+  padding: 0.7em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.redes a {
+  margin-right: 1em;
+  color: #004080;
+  text-decoration: none;
+}
+
+footer {
+  background-color: #004080;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
